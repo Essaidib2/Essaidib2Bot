@@ -7,7 +7,7 @@
 
 A collection of Python automation tools for maintaining and improving Wikimedia projects.
 
-Essaidib2Bot is a collection of maintenance scripts developed using Python and Pywikibot, primarily for the **Tachawit Wikipedia (zgh.wikipedia)**.
+Essaidib2Bot is a collection of maintenance scripts developed using Python and Pywikibot, primarily for the **Standard Moroccan Tamzight Wikipedia (zgh.wikipedia)**.
 
 The project aims to automate routine maintenance tasks, improve article quality, organize categories, and support the development of the Wikimedia community.
 
@@ -20,9 +20,9 @@ The project currently includes seven maintenance tools:
 | 1 | Uncategorized | Identifies articles without categories and manages the corresponding maintenance template. |
 | 2 | Unreferenced | Identifies articles with fewer than five references. |
 | 3 | Stub | Identifies short articles based on their Tifinagh word count. |
-| 4 | Dead-end | Identifies articles with fewer than three outgoing links. |
+| 4 | Deadend | Identifies articles with fewer than three outgoing links. |
 | 5 | Orphan | Identifies articles with fewer than three incoming links. |
-| 6 | Recategorize | Replaces redirected category names with their target categories. |
+| 6 | Catsfix | Replaces redirected category names with their target categories and removes missing categories. |
 | 7 | Top 10 Users | Identifies and publishes the ten most active contributors over the preceding 30 days. |
 
 Each tool has its own directory containing the Python script and a dedicated README with detailed documentation.
@@ -56,7 +56,7 @@ Essaidib2Bot/
 │   └── README.md
 │
 ├── Task 6 - recategorize/
-│   ├── recategorize.py
+│   ├── catsfix.py
 │   └── README.md
 │
 └── Task 7 - top10users/
@@ -132,11 +132,11 @@ Please refer to that file for the complete license terms and conditions.
 
 ## Acknowledgements
 
-Developed for Wikimedia maintenance and community support, with a focus on improving the quality and organization of the Tachawit Wikipedia.
+Developed for Wikimedia maintenance and community support, with a focus on improving the quality and organization of the Standard Moroccan Tamazight Wikipedia.
 
 - **Project:** Essaidib2Bot
 - **Platform:** Wikimedia
-- **Main project:** [Tachawit Wikipedia](https://zgh.wikipedia.org/)
+- **Main project:** [Standard Moroccan Tamazight Wikipedia](https://zgh.wikipedia.org/)
 - **Repository:** [Essaidib2Bot on GitHub](https://github.com/Essaidib2/Essaidib2Bot)
 
 ---
