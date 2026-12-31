@@ -22,7 +22,7 @@ The project currently includes seven maintenance tools:
 | 3 | Stub | Identifies short articles based on their Tifinagh word count. |
 | 4 | Deadend | Identifies articles with fewer than three outgoing links. |
 | 5 | Orphan | Identifies articles with fewer than three incoming links. |
-| 6 | Catsfix | Replaces redirected category names with their target categories and removes missing categories. |
+| 6 | Catsfixer | Replaces redirected category names with their target categories and removes missing categories. |
 | 7 | Top 10 Users | Identifies and publishes the ten most active contributors over the preceding 30 days. |
 
 Each tool has its own directory containing the Python script and a dedicated README with detailed documentation.
@@ -56,7 +56,7 @@ Essaidib2Bot/
 │   └── README.md
 │
 ├── Task 6 - recategorize/
-│   ├── catsfix.py
+│   ├── catsfixer.py
 │   └── README.md
 │
 └── Task 7 - top10users/
