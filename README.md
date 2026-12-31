@@ -55,7 +55,7 @@ Essaidib2Bot/
 │   ├── orphan.py
 │   └── README.md
 │
-├── Task 6 - recategorize/
+├── Task 6 - catsfixer/
 │   ├── catsfixer.py
 │   └── README.md
 │
